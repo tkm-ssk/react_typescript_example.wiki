@@ -1,1 +1,1 @@
-Welcome to the react_typescript_example wiki!
+- [環境構築](https://github.com/tkm-ssk/react_typescript_example/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
